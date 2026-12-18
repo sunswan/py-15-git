@@ -22,3 +22,36 @@ ada9317 Add .gitignore
 ```
 python3 main.py
 ```
+
+## Errors
+
+### 1. git commit without git add
+
+```
+$ git commit -m "Test commit"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   main.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+Git каже, що зміни в main.py не додані в індекс (not staged), тому треба спершу виконати git add main.py, а потім повторити коміт.
+
+### 2. git status outside a repository
+
+```
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+```
+
+Git каже, що ця папка не є git-репозиторієм (немає папки .git ні тут, ні в батьківських), тому треба перейти в папку проєкту, наприклад py-15-git, або виконати git init, якщо тут має бути новий репозиторій.
+
+## Pull request
+
+https://github.com/sunswan/py-15-git/pull/1
+
